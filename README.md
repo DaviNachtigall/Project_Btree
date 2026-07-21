@@ -1,6 +1,4 @@
 
-
-Markdown
 # B-Tree in C
 
 A high-performance **B-Tree** data structure implementation in C adhering strictly to the algorithms specified in *Introduction to Algorithms* (CLRS).
